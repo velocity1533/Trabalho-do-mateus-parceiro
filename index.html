@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Palmeiras - O Verdão</title>
+
+  <!-- Fonte moderna -->
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&family=Montserrat:wght@700&display=swap" rel="stylesheet">
+
+  <style>
+    /* Cores principais */
+    :root {
+      --verde-palmeiras: #006633;
+      --verde-escuro: #004d25;
+      --branco: #FFFFFF;
+      --preto: #000000;
+      --dourado: #FFD700;
+      --cinza-claro: #f5f5f5;
+    }
+
+    /* Reset */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Roboto', sans-serif;
+      background-color: var(--branco);
+      color: var(--preto);
+      line-height: 1.6;
+    }
+
+    /* Cabeçalho fixo */
+    header {
+      background: linear-gradient(135deg, var(--verde-palmeiras), var(--verde-escuro));
+      padding: 15px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      box-shadow: 0 3px 10px rgba(0,0,0,0.2);
+    }
+
+    header .logo {
+      width: 70px;
+      transition: transform 0.3s;
+    }
+
+    header .logo:hover {
+      transform: scale(1.1);
+    }
+
+    header h1 {
+      color: var(--branco);
+      font-size: 1.8em;
+      font-family: 'Montserrat', sans-serif;
+      text-transform: uppercase;
+    }
+
+    /* Seção principal */
+    .intro {
+      background: url("https://upload.wikimedia.org/wikipedia/commons/5/58/Allianz-Parque-2016.jpg") center/cover no-repeat;
+      color: var(--branco);
+      text-align: center;
+      padding: 100px 20px;
+      position: relative;
+    }
+
+    .intro::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: rgba(0,0,0,0.6);
+    }
+
+    .intro h2, .intro p, .intro a {
+      position: relative;
+      z-index: 1;
+    }
+
+    .intro h2 {
+      font-size: 2.5em;
+      font-family: 'Montserrat', sans-serif;
+      margin-bottom: 20px;
+    }
+
+    .intro p {
+      max-width: 700px;
+      margin: 0 auto 30px;
+      font-size: 1.2em;
+    }
+
+    .intro .btn {
+      background-color: var(--dourado);
+      color: var(--verde-palmeiras);
+      padding: 14px 35px;
+      border-radius: 30px;
+      font-weight: bold;
+      text-decoration: none;
+      transition: 0.3s;
+      display: inline-block;
+    }
+
+    .intro .btn:hover {
+      background-color: var(--branco);
+      color: var(--verde-escuro);
+    }
+
+    /* Notícias */
+    .noticias {
+      padding: 60px 20px;
+      text-align: center;
+      background-color: var(--cinza-claro);
+    }
+
+    .noticias h2 {
+      font-size: 2.2em;
+      color: var(--verde-palmeiras);
+      margin-bottom: 40px;
+      font-family: 'Montserrat', sans-serif;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 25px;
+      max-width: 1100px;
+      margin: 0 auto;
+    }
+
+    .noticia {
+      background: var(--branco);
+      padding: 25px;
+      border-radius: 12px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      transition: transform 0.3s;
+    }
+
+    .noticia:hover {
+      transform: translateY(-5px);
+    }
+
+    .noticia h3 {
+      font-size: 1.5em;
+      color: var(--verde-palmeiras);
+      margin-bottom: 10px;
+    }
+
+    .noticia p {
+      font-size: 1em;
+      color: var(--preto);
+    }
+
+    /* Rodapé */
+    footer {
+      background: var(--preto);
+      color: var(--branco);
+      padding: 30px 20px;
+      text-align: center;
+    }
+
+    footer .logo-footer {
+      width: 80px;
+      margin-bottom: 10px;
+    }
+
+    footer nav {
+      margin: 15px 0;
+    }
+
+    footer nav a {
+      color: var(--dourado);
+      text-decoration: none;
+      margin: 0 12px;
+      font-weight: bold;
+      transition: color 0.3s;
+    }
+
+    footer nav a:hover {
+      color: var(--branco);
+    }
+
+    footer p {
+      font-size: 0.9em;
+      margin-top: 10px;
+    }
+
+    /* Responsividade */
+    @media (max-width: 768px) {
+      header h1 {
+        font-size: 1.3em;
+      }
+
+      .intro h2 {
+        font-size: 2em;
+      }
+
+      .intro p {
+        font-size: 1em;
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- Cabeçalho -->
+  <header>
+    <img src="logo-palmeiras.png" alt="Escudo do Palmeiras" class="logo">
+    <h1>Palmeiras - O Maior Campeão</h1>
+  </header>
+
+  <!-- Seção Principal -->
+  <section class="intro">
+    <h2>Bem-vindo ao Verdão!</h2>
+    <p>O Palmeiras é um dos clubes mais tradicionais do Brasil, com uma história de glórias e conquistas. Aqui você encontra notícias, jogos, títulos e a paixão da torcida que nunca abandona.</p>
+    <a href="#noticias" class="btn">Últimas Notícias</a>
+  </section>
+
+  <!-- Notícias -->
+  <section id="noticias" class="noticias">
+    <h2>Últimas Notícias</h2>
+    <div class="grid">
+      <div class="noticia">
+        <h3>🏆 Palmeiras conquista a Libertadores 2025!</h3>
+        <p>Mais uma vez, o Verdão levanta a taça e reafirma sua grandeza no futebol sul-americano.</p>
+      </div>
+      <div class="noticia">
+        <h3>🇧🇷 Craques do Palmeiras brilham na Seleção</h3>
+        <p>Atletas do Verdão são destaques nas Eliminatórias, levando a força alviverde para o mundo.</p>
+      </div>
+      <div class="noticia">
+        <h3>⚽ Verdão invicto no Brasileirão</h3>
+        <p>Com uma campanha impecável, o Palmeiras lidera a tabela e segue firme rumo a mais um título.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Rodapé -->
+  <footer>
+    <img src="logo-palmeiras.png" alt="Escudo do Palmeiras" class="logo-footer">
+    <nav>
+      <a href="#">Home</a>
+      <a href="#">Sobre</a>
+      <a href="#">Notícias</a>
+      <a href="#">Contato</a>
+    </nav>
+    <p>&copy; 2025 Palmeiras. Todos os direitos reservados.</p>
+  </footer>
+</body>
+</html>
